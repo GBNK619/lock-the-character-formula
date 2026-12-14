@@ -30,3 +30,4 @@ function main(): void {
 }
 
 main();
+// validation: entry text length guard verified against the 1000-char gate
